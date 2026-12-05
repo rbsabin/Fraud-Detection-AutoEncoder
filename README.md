@@ -241,11 +241,9 @@ The full test prediction CSV files are retained locally but excluded from the Gi
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/rbsabin/Fraud-Detection-AutoEncoder.git
 cd Fraud-Detection-AutoEncoder
 ```
-
-Replace `<YOUR_GITHUB_REPOSITORY_URL>` with the actual repository URL.
 
 ### Step 2: Download the Dataset
 
