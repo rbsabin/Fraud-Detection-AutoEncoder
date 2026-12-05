@@ -1,0 +1,21 @@
+{
+    "experiment": "Experiment 2 - Validation Threshold Optimization",
+    "threshold": 11.252717018127441,
+    "validation_f1_score": 0.699029126163974,
+    "precision": 0.6146788990825688,
+    "recall": 0.7052631578947368,
+    "f1_score": 0.6568627450980392,
+    "roc_auc": 0.9477519326550652,
+    "average_precision": 0.5328319410999736,
+    "training_device": "mps",
+    "epochs": 20,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "hidden_neurons": [
+        64,
+        32
+    ],
+    "training_samples": 169951,
+    "validation_samples": 56745,
+    "testing_samples": 56746
+}

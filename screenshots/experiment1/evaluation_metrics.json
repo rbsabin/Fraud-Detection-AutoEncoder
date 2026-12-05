@@ -1,0 +1,17 @@
+{
+    "precision": 0.42196531791907516,
+    "recall": 0.7684210526315789,
+    "f1_score": 0.5447761194029851,
+    "roc_auc": 0.9473845865126179,
+    "average_precision": 0.5339619364409228,
+    "training_device": "mps",
+    "epochs": 20,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "hidden_neurons": [
+        64,
+        32
+    ],
+    "training_samples": 226602,
+    "testing_samples": 56746
+}

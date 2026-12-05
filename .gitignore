@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific exclusions
+
+# Original dataset
+data/
+
+# Generated model outputs
+outputs/
+
+# Large prediction files are retained locally
+screenshots/**/test_predictions.csv
+
+# macOS files
+.DS_Store
+
+# Model artifacts
+*.pt
+*.pth
+*.pkl
+*.joblib
